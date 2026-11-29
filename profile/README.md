@@ -13,7 +13,7 @@ The check reads only a website's public pages. A report is not the decision of a
 
 ### Open data
 
-**[Payments Registry](https://github.com/paychacha/payments-registry)**: which payment methods people use in each country, and which payment providers support them. 715 methods and 48 providers in plain YAML, under CC BY 4.0. Providers are invited to register and correct their own entries through pull requests.
+**[Payments Registry](https://github.com/paychacha/payments-registry)**: which payment methods people use in each country, and which payment providers support them. 715 methods and 49 providers in plain YAML, under CC BY 4.0. Providers are invited to register and correct their own entries through pull requests.
 
 ### On paychacha.com
 
