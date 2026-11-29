@@ -15,6 +15,12 @@ The check reads only a website's public pages. A report is not the decision of a
 
 **[Payments Registry](https://github.com/paychacha/payments-registry)**: which payment methods people use in each country, and which payment providers support them. 715 methods and 49 providers in plain YAML, under CC BY 4.0. Providers are invited to register and correct their own entries through pull requests.
 
+<p align="center">
+  <a href="https://github.com/paychacha/payments-registry"><img src="https://raw.githubusercontent.com/paychacha/.github/main/assets/payment-map-en.png" alt="Payment methods around the world: 116 methods in 12 regions, drawn from the registry's data" width="100%"></a>
+</p>
+
+<sub>In each region, the methods supported by the most providers in the registry. Logos and brand names belong to their owners and are shown only to identify each payment method; they are not open data, and their use does not imply any affiliation or endorsement. To have a mark removed, write to hello@paychacha.com.</sub>
+
 ### On paychacha.com
 
 - [Payment methods by country](https://paychacha.com/payment-methods)
